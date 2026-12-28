@@ -1,0 +1,72 @@
+*> Estado compartilhado entre os programas. Os pares -LEN/-TEXT guardam textos de tamanho variável.
+01 CONFIG-DATA EXTERNAL.
+   05 CFG-JSON               PIC X(16384).
+   05 CFG-PREFIXES-POS       BINARY-LONG.
+   05 CFG-PREFIXES-LEN       BINARY-LONG.
+   05 CFG-OWNERS-POS         BINARY-LONG.
+   05 CFG-OWNERS-LEN         BINARY-LONG.
+   05 CFG-HOST               PIC X(256).
+   05 CFG-PORT               PIC X(8).
+   05 CFG-USER.
+      10 CFG-USER-LEN        BINARY-LONG.
+      10 CFG-USER-CAP        BINARY-LONG.
+      10 CFG-USER-TEXT       PIC X(256).
+   05 CFG-PASSWORD.
+      10 CFG-PASSWORD-LEN    BINARY-LONG.
+      10 CFG-PASSWORD-CAP    BINARY-LONG.
+      10 CFG-PASSWORD-TEXT   PIC X(512).
+   05 CFG-UNKNOWN            PIC X.
+   05 CFG-FROM-ME            PIC X.
+   05 CFG-ADMIN              PIC X.
+   05 CFG-EXEC               PIC X.
+   05 CFG-INTERVAL           BINARY-LONG.
+01 CATALOG-DATA EXTERNAL.
+   05 CATALOG-LEN            BINARY-LONG.
+   05 CATALOG-JSON           PIC X(65536).
+01 SESSION-ID EXTERNAL.
+   05 SESSION-LEN            BINARY-LONG.
+   05 SESSION-CAP            BINARY-LONG.
+   05 SESSION-TEXT           PIC X(256).
+01 RECEIVED-DATA EXTERNAL.
+   05 MSG-JSON.
+      10 MSG-JSON-LEN        BINARY-LONG.
+      10 MSG-JSON-CAP        BINARY-LONG.
+      10 MSG-JSON-TEXT       PIC X(262144).
+   05 MSG-ID.
+      10 MSG-ID-LEN          BINARY-LONG.
+      10 MSG-ID-CAP          BINARY-LONG.
+      10 MSG-ID-TEXT         PIC X(256).
+   05 MSG-CHAT.
+      10 MSG-CHAT-LEN        BINARY-LONG.
+      10 MSG-CHAT-CAP        BINARY-LONG.
+      10 MSG-CHAT-TEXT       PIC X(256).
+   05 MSG-SENDER.
+      10 MSG-SENDER-LEN      BINARY-LONG.
+      10 MSG-SENDER-CAP      BINARY-LONG.
+      10 MSG-SENDER-TEXT     PIC X(256).
+   05 MSG-BODY.
+      10 MSG-BODY-LEN        BINARY-LONG.
+      10 MSG-BODY-CAP        BINARY-LONG.
+      10 MSG-BODY-TEXT       PIC X(65536).
+   05 MSG-PREFIX.
+      10 MSG-PREFIX-LEN      BINARY-LONG.
+      10 MSG-PREFIX-CAP      BINARY-LONG.
+      10 MSG-PREFIX-TEXT     PIC X(32).
+   05 MSG-COMMAND.
+      10 MSG-COMMAND-LEN     BINARY-LONG.
+      10 MSG-COMMAND-CAP     BINARY-LONG.
+      10 MSG-COMMAND-TEXT    PIC X(64).
+   05 MSG-ARG.
+      10 MSG-ARG-LEN         BINARY-LONG.
+      10 MSG-ARG-CAP         BINARY-LONG.
+      10 MSG-ARG-TEXT        PIC X(65536).
+   05 MSG-KEY-POS            BINARY-LONG.
+   05 MSG-KEY-LEN            BINARY-LONG.
+   05 MSG-IS-GROUP           PIC X.
+   05 MSG-FROM-ME            PIC X.
+   05 MSG-IS-OWNER           PIC X.
+*> Resultado de API-CALL: corpo da resposta, ou o motivo da falha.
+01 RESPONSE EXTERNAL.
+   05 RESPONSE-LEN           BINARY-LONG.
+   05 RESPONSE-CAP           BINARY-LONG.
+   05 RESPONSE-TEXT          PIC X(4194304).

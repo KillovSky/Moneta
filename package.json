@@ -1,0 +1,43 @@
+{
+  "name": "moneta",
+  "version": "1.0.0",
+  "build_date": "28-12-2026",
+  "private": true,
+  "description": "Plugin em COBOL para a Iris 2.0: recebe mensagens por Socket.IO e usa os recursos da Iris pela API REST.",
+  "scripts": {
+    "start": "./moneta",
+    "setup": "./build.sh"
+  },
+  "author": "KillovSky",
+  "documentation": "https://github.com/KillovSky/Moneta/tree/main/docs",
+  "homepage": "https://github.com/KillovSky/Moneta",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KillovSky/Moneta.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KillovSky/Moneta/issues"
+  },
+  "social": {
+    "github": "https://github.com/KillovSky",
+    "npm": "https://npmjs.com/~killovsky",
+    "other": "https://linktr.ee/killovsky"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "funding": [
+    {
+      "type": "kofi",
+      "url": "http://ko-fi.com/killovsky"
+    },
+    {
+      "type": "others",
+      "url": "https://linktr.ee/killovsky"
+    }
+  ],
+  "devDependencies": {},
+  "directories": {
+    "doc": "docs"
+  },
+  "main": "src/moneta.cob"
+}
